@@ -1,0 +1,195 @@
+
+.about-banner {
+  background: linear-gradient(120deg, #103d29, #16834a);
+  padding: 85px 0;
+  color: white;
+}
+
+.about-banner span {
+  color: #9be7b5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-banner h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.about-banner p {
+  color: #e0eee4;
+  font-size: 17px;
+}
+
+.about-main-image {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.about-label {
+  color: #16834a;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-intro h2 {
+  color: #103d29;
+  font-size: 36px;
+  font-weight: 800;
+  margin: 18px 0;
+}
+
+.about-intro p {
+  color: #626b65;
+  line-height: 1.8;
+}
+
+.about-company-details {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.about-company-details div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  color: #103d29;
+}
+
+.about-company-details i {
+  color: #16834a;
+  font-size: 20px;
+  width: 25px;
+}
+
+.mission-section {
+  background: #f3f8f4;
+}
+
+.about-heading {
+  margin-bottom: 45px;
+}
+
+.about-heading h2 {
+  color: #103d29;
+  font-size: 36px;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.about-heading p {
+  color: #68736b;
+}
+
+.mission-card {
+  background: white;
+  padding: 40px;
+  height: 100%;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.mission-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 12px;
+  background: #eaf5ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.mission-icon i {
+  font-size: 28px;
+  color: #16834a;
+}
+
+.mission-card h3 {
+  color: #103d29;
+  font-weight: 700;
+}
+
+.mission-card p {
+  color: #68736b;
+  line-height: 1.8;
+}
+
+.why-card {
+  background: white;
+  padding: 35px 25px;
+  height: 100%;
+  text-align: center;
+  border: 1px solid #e5eee7;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 25px rgba(16, 61, 41, 0.1);
+}
+
+.why-card i {
+  color: #16834a;
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.why-card h4 {
+  color: #103d29;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.why-card p {
+  color: #68736b;
+  line-height: 1.7;
+}
+
+.about-cta {
+  background: #16834a;
+  color: white;
+  padding: 65px 0;
+}
+
+.about-cta h2 {
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.about-cta p {
+  margin: 15px 0 25px;
+}
+
+.about-cta .btn {
+  padding: 12px 28px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .about-banner h1 {
+    font-size: 36px;
+  }
+
+  .about-main-image {
+    height: 300px;
+  }
+
+  .about-intro h2,
+  .about-heading h2 {
+    font-size: 29px;
+  }
+
+  .about-cta h2 {
+    font-size: 27px;
+  }
+}

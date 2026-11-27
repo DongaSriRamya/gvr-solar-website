@@ -1,0 +1,144 @@
+
+.products-banner {
+  background: linear-gradient(90deg, rgba(10, 48, 31, 0.9), rgba(10, 48, 31, 0.65)),
+    url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+  color: #fff;
+}
+
+.products-banner span,
+.products-heading span {
+  color: #75d69b;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.products-banner h1 {
+  font-size: 46px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.products-banner p {
+  font-size: 17px;
+  margin: 0;
+}
+
+.products-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.products-heading span {
+  color: var(--primary-green);
+}
+
+.products-heading h2 {
+  color: var(--dark-green);
+  font-size: 34px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.products-heading p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.product-card {
+  height: 100%;
+  padding: 30px 24px;
+  background: #fff;
+  border: 1px solid #e8eee9;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 28px rgba(22, 131, 74, 0.12);
+  border-color: #b7dfc5;
+}
+
+.product-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--light-green);
+  color: var(--primary-green);
+  border-radius: 12px;
+  font-size: 27px;
+  margin-bottom: 22px;
+}
+
+.product-card h3 {
+  color: var(--dark-green);
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.product-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 120px;
+}
+
+.product-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
+
+.product-card li {
+  color: #444;
+  font-size: 13px;
+  margin-bottom: 12px;
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+}
+
+.product-card li i {
+  color: var(--primary-green);
+  margin-top: 3px;
+}
+
+.products-cta {
+  background: var(--dark-green);
+  color: #fff;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.products-cta h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.products-cta p {
+  color: #d5e5da;
+  margin-bottom: 25px;
+}
+
+.products-cta-btn {
+  background: #fff;
+  color: var(--dark-green);
+  padding: 12px 25px;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+.products-cta-btn:hover {
+  background: #75d69b;
+  color: #103d29;
+}

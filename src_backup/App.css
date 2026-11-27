@@ -1,0 +1,33 @@
+:root {
+  --primary-green: #16834a;
+  --dark-green: #103d29;
+  --light-green: #eaf5ee;
+  --text-dark: #222;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--dark-green);
+}
+
+.btn-primary-green {
+  background: var(--primary-green);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+}
+
+.btn-primary-green:hover {
+  background: var(--dark-green);
+  color: white;
+}

@@ -1,0 +1,167 @@
+.hero-section {
+  background: #f0f8f2;
+  padding: 80px 0;
+}
+
+.hero-tag,
+.section-label {
+  color: #16834a;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 800;
+  color: #103d29;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.hero-content h1 span {
+  color: #16834a;
+}
+
+.hero-content p {
+  font-size: 17px;
+  color: #626b65;
+  line-height: 1.8;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.hero-buttons .btn {
+  padding: 12px 22px;
+}
+
+.hero-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.highlights-section {
+  background: #103d29;
+  padding: 35px 0;
+  color: white;
+}
+
+.highlight-item h2 {
+  color: #70d69a;
+  font-weight: 800;
+  font-size: 36px;
+}
+
+.highlight-item p {
+  margin: 0;
+}
+
+.home-about-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.home-about-content {
+  padding: 35px;
+}
+
+.home-about-content h2,
+.section-heading h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #103d29;
+  margin: 15px 0;
+}
+
+.home-about-content p {
+  color: #626b65;
+  line-height: 1.8;
+}
+
+.services-section {
+  background: #f6faf7;
+}
+
+.section-heading {
+  margin-bottom: 45px;
+}
+
+.section-heading p {
+  color: #68736b;
+}
+
+.service-card {
+  background: white;
+  padding: 35px;
+  height: 100%;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.service-card i {
+  font-size: 38px;
+  color: #16834a;
+  margin-bottom: 20px;
+}
+
+.service-card h4 {
+  font-weight: 700;
+  color: #103d29;
+}
+
+.service-card p {
+  color: #68736b;
+  line-height: 1.7;
+}
+
+.service-card a {
+  color: #16834a;
+  font-weight: 700;
+}
+
+.home-cta {
+  background: #16834a;
+  color: white;
+  padding: 65px 0;
+}
+
+.home-cta h2 {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.home-cta p {
+  margin: 15px 0 25px;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-image {
+    margin-top: 35px;
+    height: 280px;
+  }
+
+  .home-about-content {
+    padding: 25px 0;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+}

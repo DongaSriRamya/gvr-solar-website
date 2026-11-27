@@ -1,0 +1,163 @@
+
+.gallery-banner {
+  background: linear-gradient(
+      90deg,
+      rgba(10, 48, 31, 0.92),
+      rgba(10, 48, 31, 0.65)
+    ),
+    url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+  color: #fff;
+}
+
+.gallery-banner span,
+.gallery-heading span {
+  color: #75d69b;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.gallery-banner h1 {
+  font-size: 46px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.gallery-banner p {
+  font-size: 17px;
+  max-width: 650px;
+  line-height: 1.7;
+}
+
+.gallery-heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 45px;
+}
+
+.gallery-heading span {
+  color: var(--primary-green);
+}
+
+.gallery-heading h2 {
+  color: var(--dark-green);
+  font-size: 34px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.gallery-heading p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.gallery-card {
+  position: relative;
+  height: 280px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #eee;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.1);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 25px;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8),
+    transparent 75%
+  );
+  color: #fff;
+}
+
+.gallery-overlay span {
+  color: #75d69b;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.gallery-overlay h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 8px 0 0;
+}
+
+.gallery-disclaimer {
+  color: #777;
+  text-align: center;
+  font-size: 13px;
+  margin-top: 35px;
+}
+
+.gallery-cta {
+  background: var(--dark-green);
+  color: #fff;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.gallery-cta h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.gallery-cta p {
+  color: #d5e5da;
+  margin-bottom: 25px;
+}
+
+.gallery-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  color: var(--dark-green);
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.gallery-cta-btn:hover {
+  background: #75d69b;
+  color: var(--dark-green);
+}
+
+@media (max-width: 767px) {
+  .gallery-banner {
+    padding: 75px 0;
+  }
+
+  .gallery-banner h1 {
+    font-size: 36px;
+  }
+
+  .gallery-heading h2 {
+    font-size: 28px;
+  }
+
+  .gallery-card {
+    height: 250px;
+  }
+}

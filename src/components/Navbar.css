@@ -1,0 +1,90 @@
+
+.gvr-navbar {
+  background: #fff;
+  padding: 14px 0;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.gvr-brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-name {
+  color: var(--dark-green);
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.brand-name span {
+  color: var(--primary-green);
+}
+
+.gvr-brand small {
+  color: #777;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-top: 5px;
+}
+
+.gvr-navbar .navbar-nav {
+  gap: 3px;
+}
+
+.gvr-navbar .nav-link {
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 9px !important;
+  transition: 0.2s ease;
+}
+
+.gvr-navbar .nav-link:hover,
+.gvr-navbar .nav-link.active {
+  color: var(--primary-green);
+}
+
+.navbar-quote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--primary-green);
+  color: #fff;
+  padding: 12px 17px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.navbar-quote-btn:hover {
+  background: var(--dark-green);
+  color: #fff;
+}
+
+.gvr-navbar .navbar-toggler {
+  border-color: #ddd;
+  padding: 6px 9px;
+}
+
+.gvr-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(22, 131, 74, 0.15);
+}
+
+@media (max-width: 991px) {
+  .gvr-navbar .navbar-nav {
+    align-items: stretch !important;
+    padding-top: 15px;
+  }
+
+  .gvr-navbar .nav-link {
+    padding: 11px 5px !important;
+  }
+
+  .navbar-quote-btn {
+    margin-top: 10px;
+    justify-content: center;
+  }
+}
